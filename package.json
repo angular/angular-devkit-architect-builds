@@ -1,6 +1,6 @@
 {
   "name": "@angular-devkit/architect",
-  "version": "0.2203.1+sha-8b69b7a",
+  "version": "0.2203.1+sha-5a62bb3",
   "description": "Angular Build Facade",
   "experimental": true,
   "bin": {
@@ -26,7 +26,7 @@
     "./package.json": "./package.json"
   },
   "dependencies": {
-    "@angular-devkit/core": "github:angular/angular-devkit-core-builds#8b69b7a",
+    "@angular-devkit/core": "github:angular/angular-devkit-core-builds#5a62bb3",
     "rxjs": "7.8.2"
   },
   "builders": "./builders/builders.json",
